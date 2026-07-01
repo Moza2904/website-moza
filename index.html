@@ -1,66 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Happy Birthday</title>
+        <link rel="stylesheet" href="birthday.css"
+    </head>
+    <audio id="music" loop>
 
-<head>
-    <title>website moza</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<source src="spotify.mp3">
 
-<body>
-    <nav>
-        <h1>Moza's website</h1>
-        <h2 clas="logo">Moza</h2>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Gallery</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-    </nav>
+</audio>
 
-    <div class="container">
-        <section class="hero">
-            <div class="hero-content">
-                <div class="hero-text">
-            <h1 class="hero-title">🌊 Welcome To My Website 🌊</h1>
-            <p class="hero-text">
-                Halo!Aku moza 🙌 <br><br>
-                Seorang pelajar HTML & CSS.
-                Aku menyukai pantai,langit biru,dan sunset.
-                <br><br>
-                🌊 Pantai . ☁️ Langit . 🌅 Sunset
-            </p>
-            <a href="#gallery" class="btn">Lihat Gallery</a>
-            <div class="hero-image">
-                <img src="sunset.jpeg" alt="foto profil">
-            </div>
-            </div>
-            </div>
-        </section>
-        <hr>
-        <h2>Tentang aku</h2>
-        <p class="deskripsi">
-            Aku sedang belajar membuat website menggunakan HTML dan CSS.
-    Website ini adalah tempatku untuk belajar,berkembang,dan menunjukkan hasil karya yang ku buat.
-    🌅 Aku sangat menyukai pantai,langit biru,dan sunset karena membuatku merasa tenang.
-       </p>
-        <button>Hubungi saya</button>
-        <section id="gallery">
-            <h2>Gallery</h2>
-            <div class="gallery">
-            <img src="sunset.jpeg" alt="foto sunset">
-            <img src="langit estetik.png" alt="foto langit estetik">
-            <img src="Copilot_20260630_213551.jpg" alt="foto pantai">
-            </div>
-            </section>
-            <section id="contact">
-                <h2>Contact</h2>
-                <p>📧 Email : mozaaprilia266@gmail.com</p>
-                <p>📱 WhatsApp : 083199165084</p>
-                <p>📸 Instagram : @ap.rillia02</p>
-            </section>
-        </div>
+<button class="musicBtn" onclick="playMusic()">
+
+🎵
+
+</button>
+    <body>
+        <div class="confetti"></div>
+        <div id="cursor"></div>
+        <div id="loading">
+
+<h1>🎂</h1>
+
+<h2>Preparing Your Surprise...</h2>
+
+</div>
+        <div class="stars">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        <div class="balloons">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
     </div>
-</body>
+    <div class="hearts"></div>
+        <div class="container">
+            <img src="birthday.zaa.jpeg" class="photo"
+            <marquee behavior="scroll" direction="left">
 
+🎂 Happy Birthday Diriku ❤️ Semoga semua impianku tercapai ✨
+
+</marquee>
+            <h1 id="typing"></h1>
+            <h2 class="shine">
+        Happy Birthday, mozaa ❤️
+    </h2>
+            <h3 id="countdown"></h3>
+            <p>Hari ini adalah hari yang spesial ❤️</p>
+        <button onclick="showLetter()">
+            💌 Open Letter
+         </button>
+            <div id="letter" class="hidden">
+            <h2>Untukku ❤️</h2>
+             <p>
+        Terimakasih diriku,sudah bertahan sejauh ini,bahkan di hari hari saat
+        langkah terasa berat.Semoga hatiku tetep kuat dan mimpiku tak pernah padam.
+    </p>
+    </div>
+    <h2>📸 My Memories</h2>
+    <div class="gallery">
+        <img src="WhatsApp Image 2026-06-10 at 10.40.44.jpeg" alt="Memory 1">
+        <img src="WhatsApp Image 2026-06-10 at 10.40.44.jpeg" alt="Memory 2">
+        <img src="WhatsApp Image 2026-06-02 at 19.14.12.jpeg" alt="Memory 3">
+        <div class="cake">
+    🎂
+</div>
+    </div>
+<p class="quote">
+    "Some moments become memories,
+    but today becomes a beautiful chapter of my life. ❤️"
+</p>
+</div>
+    <button onclick="showMessage()">
+        🎁 Open Gift
+    </button>
+     <h2 id="pesan"></h2>
+     <div class="spotify">
+
+<iframe
+src="https://open.spotify.com/embed/track/6VgyRGeR4cw6yNGazjGFhu?utm_source=generator&si=26759326b3fc4a2d"
+width="300"
+height="80"
+frameborder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+</div>
+
+      <footer>
+        Made with ❤️ by Moza
+    </footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+    <div class="balloons">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
 </html>
